@@ -1,6 +1,6 @@
 # US case law: The federal district courts of the Fifth Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Fifth Circuit, United States, which global-law reads at `united-states/ca5-district/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Fifth Circuit, United States, which global-law reads at `united-states/federal/ca5-district/caselaw/`.
 
 Every published opinion of the federal district courts of the Fifth Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 28,576 decisions from 1796-01-01 to the end of the source (F. Supp., F. Supp. 2d, F. Supp. 3d, F.R.D., F., B.R., F.2d, F. Cas., Mart. (o.s.)).
